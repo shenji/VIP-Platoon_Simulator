@@ -1,0 +1,6 @@
+metric,unit_label,idm,acc,acc_minus_idm,percent_of_idm
+min_gap_m,Minimum gap (m),20.39735941,19.01605504,-1.38130437,-6.771976423
+min_ttc_s,Minimum finite TTC (s),8.715918244,7.353331835,-1.362586409,-15.63330875
+mean_follower_speed_mps,Mean follower speed (m/s),17.97780491,18.1333451,0.1555401908,0.8651789893
+mean_gap_m,Mean gap (m),31.49246442,29.20000665,-2.292457769,-7.279385122
+max_follower_amplification,Max follower amplification,1.001782591,1.094485767,0.0927031756,9.253821777
